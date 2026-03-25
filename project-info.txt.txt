@@ -1,0 +1,20 @@
+Project Name: Sérénité – AI-Powered Wellness & Nutrition Assistant
+
+Description:
+This project is an AI-powered wellness application developed using Google AI Studio. It helps users maintain a healthy lifestyle by analyzing food images, estimating nutritional values, and providing personalized recommendations.
+
+Features:
+- AI-based food image analysis
+- Nutritional breakdown (calories, protein, carbs, fats)
+- Personalized workout suggestions
+- AI chatbot for wellness guidance
+- Daily habit tracking and progress monitoring
+
+AI Integration:
+The application uses Google AI Studio (Gemini API) to analyze user inputs and food images, generate nutritional insights, and provide intelligent recommendations.
+
+Note:
+This project was developed using a platform-based AI tool (Google AI Studio). Therefore, the full traditional source code is not available. However, the functionality and implementation are demonstrated through the application interface, screenshots, and documentation.
+
+Author:
+Shrawasti Waghmare
